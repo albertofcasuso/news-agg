@@ -1,0 +1,77 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "news-rss",
+  "compatibility_date": "2026-11-26",
+  "compatibility_flags": ["global_fetch_strictly_public"],
+  "workers_dev": false,
+  "preview_urls": false,
+  "observability": {
+    "enabled": true,
+    "logs": { "invocation_logs": false },
+  },
+  "env": {
+    "api": {
+      "name": "news-rss-api-local",
+      "main": "apps/api/src/index.ts",
+      "vars": {
+        "APP_ENV": "development",
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "news-rss-local",
+          "database_id": "news-rss-local",
+          "migrations_dir": "packages/database/migrations",
+        },
+      ],
+      "queues": {
+        "producers": [{ "queue": "news-rss-jobs-local", "binding": "INGESTION_QUEUE" }],
+      },
+      "assets": {
+        "directory": "apps/web/dist",
+        "binding": "ASSETS",
+        "not_found_handling": "single-page-application",
+        "run_worker_first": true,
+      },
+    },
+    "ingestion": {
+      "name": "news-rss-ingestion-local",
+      "main": "apps/ingestion-worker/src/index.ts",
+      "vars": {
+        "DLQ_NAME": "news-rss-dlq-local",
+        "BLOCKED_FEED_HOSTS": "",
+        "HISTORY_RETENTION_DAYS": "0",
+      },
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "news-rss-local",
+          "database_id": "news-rss-local",
+          "migrations_dir": "packages/database/migrations",
+        },
+      ],
+      "queues": {
+        "producers": [{ "queue": "news-rss-jobs-local", "binding": "INGESTION_QUEUE" }],
+        "consumers": [
+          {
+            "queue": "news-rss-jobs-local",
+            "max_batch_size": 5,
+            "max_batch_timeout": 3,
+            "max_retries": 3,
+            "max_concurrency": 2,
+            "dead_letter_queue": "news-rss-dlq-local",
+          },
+          {
+            "queue": "news-rss-dlq-local",
+            "max_batch_size": 5,
+            "max_retries": 3,
+            "max_concurrency": 1,
+          },
+        ],
+      },
+      "triggers": {
+        "crons": ["*/5 * * * *"],
+      },
+    },
+  },
+}

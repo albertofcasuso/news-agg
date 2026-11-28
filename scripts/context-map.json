@@ -1,0 +1,38 @@
+{
+  "frontend": [
+    "apps/web/AGENTS.md",
+    "docs/architecture/frontend.md",
+    ".agents/skills/frontend-feature/SKILL.md"
+  ],
+  "backend": [
+    "packages/backend/AGENTS.md",
+    "docs/architecture/backend.md",
+    ".agents/skills/backend-feature/SKILL.md"
+  ],
+  "ingestion": [
+    "apps/ingestion-worker/AGENTS.md",
+    "packages/rss/AGENTS.md",
+    "docs/architecture/ingestion-flow.md",
+    "docs/specs/0001-rss-ingestion/specification.md",
+    ".agents/skills/rss-feed-debugging/SKILL.md"
+  ],
+  "architecture": [
+    "docs/architecture/frontend.md",
+    "docs/architecture/backend.md",
+    "docs/domain/glossary.md",
+    "docs/decisions/ADR-0001-phase-one.md",
+    ".agents/skills/architecture-review/SKILL.md"
+  ],
+  "product": [
+    "docs/foundation/manifesto.md",
+    "docs/product/roadmap.md",
+    "docs/governance/authority.md",
+    ".agents/skills/feature-planning/SKILL.md"
+  ],
+  "operations": [
+    "docs/operations/deployment.md",
+    "docs/operations/runbooks.md",
+    "docs/architecture/security.md",
+    ".agents/skills/verification/SKILL.md"
+  ]
+}

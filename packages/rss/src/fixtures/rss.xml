@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>La Gaceta</title><language>es</language>
+    <item>
+      <title>Elecciones y política</title><link>/noticias/elecciones?id=7&amp;utm_source=rss#portada</link><guid isPermaLink="false">gaceta-7</guid>
+      <description><![CDATA[<p>Un balance &amp; contexto&nbsp;local.</p><script>ignore()</script>]]></description>
+      <dc:creator>Ada</dc:creator><pubDate>Thu, 26 Nov 2026 13:00:00 GMT</pubDate>
+      <category>Política</category><media:thumbnail url="/media/elecciones.jpg"/>
+    </item>
+    <item><title>Sin URL</title><link>javascript:alert(1)</link></item>
+  </channel>
+</rss>

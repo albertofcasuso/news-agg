@@ -1,0 +1,11 @@
+{
+  "name": "@news/rss",
+  "private": true,
+  "type": "module",
+  "exports": "./src/index.ts",
+  "dependencies": {
+    "saxes": "6.0.0",
+    "parse5": "8.1.1"
+  },
+  "devDependencies": {}
+}

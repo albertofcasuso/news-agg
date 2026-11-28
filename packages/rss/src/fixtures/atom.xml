@@ -1,0 +1,6 @@
+<feed xmlns="http://www.w3.org/2005/Atom" xml:base="/noticias/" xml:lang="es">
+<title>Actualidad local</title>
+<entry><id>tag:gaceta,2026:item-2</id><title>Nuevo pleno</title><link rel="self" href="pleno.xml"/><link rel="alternate" href="pleno"/>
+<summary type="html">&lt;p&gt;Votación &amp;nbsp;abierta&lt;/p&gt;</summary>
+<author><name>Bea</name></author><category term="Local"/><updated>2026-11-26T15:00:00Z</updated></entry>
+</feed>

@@ -1,0 +1,1 @@
+CREATE INDEX `runs_finished` ON `ingestion_runs` (`finished_at`);

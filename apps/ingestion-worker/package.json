@@ -1,0 +1,10 @@
+{
+  "name": "@news/ingestion-worker",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@news/backend": "workspace:*",
+    "@news/contracts": "workspace:*"
+  },
+  "devDependencies": {}
+}

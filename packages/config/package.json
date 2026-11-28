@@ -1,0 +1,10 @@
+{
+  "name": "@news/config",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./tsconfig": "./tsconfig.json"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
