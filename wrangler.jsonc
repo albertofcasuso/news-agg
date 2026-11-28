@@ -19,8 +19,8 @@
       "d1_databases": [
         {
           "binding": "DB",
-          "database_name": "news-rss-local",
-          "database_id": "news-rss-local",
+          "database_name": "news-rss",
+          "database_id": "news-rss",
           "migrations_dir": "packages/database/migrations",
         },
       ],
@@ -45,8 +45,8 @@
       "d1_databases": [
         {
           "binding": "DB",
-          "database_name": "news-rss-local",
-          "database_id": "news-rss-local",
+          "database_name": "news-rss",
+          "database_id": "news-rss",
           "migrations_dir": "packages/database/migrations",
         },
       ],
